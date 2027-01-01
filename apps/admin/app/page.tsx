@@ -1,0 +1,1 @@
+export default function Page(){return <main><h1>Event Tracking Admin</h1><p>Admin application scaffold</p></main>}
