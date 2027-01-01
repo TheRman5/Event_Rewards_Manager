@@ -1,0 +1,1 @@
+import {Text,View} from 'react-native';export default function Home(){return <View style={{padding:30}}><Text>Event Tracking mobile starter</Text></View>}
